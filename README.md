@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🔐 Password Manager
+# Password Manager
 
 **A self-hosted password vault built with Next.js, MongoDB and AES encryption.**
 
@@ -10,13 +10,11 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-Mongoose-47A248?logo=mongodb&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)
 
-### [🚀 Live demo](https://password-manager-or8atao40-7skys-projects.vercel.app/)
-
 </div>
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### Your vault
 
@@ -42,17 +40,17 @@
 
 ---
 
-## ✨ Features
+## Features
 
-- 👤 **Accounts**: sign up and log in. Account passwords are hashed with **bcrypt**.
-- 🍪 **Sessions**: a signed **JWT** in an `httpOnly`, `sameSite=strict` cookie, valid for 7 days.
-- 🔒 **Encrypted vault**: every saved password is encrypted with **AES** before it reaches the database.
-- 🎲 **Password generator**: create strong random passwords in one click.
-- 💪 **Strength rating**: every entry is rated weak, medium or strong.
-- 🗂️ **Categories and search**: `personal`, `work`, `finance` and `device`, plus instant search.
-- 📱 **Responsive**: works on phones, tablets and desktops.
+- **Accounts**: sign up and log in. Account passwords are hashed with **bcrypt**.
+- **Sessions**: a signed **JWT** in an `httpOnly`, `sameSite=strict` cookie, valid for 7 days.
+- **Encrypted vault**: every saved password is encrypted with **AES** before it reaches the database.
+- **Password generator**: create strong random passwords in one click.
+- **Strength rating**: every entry is rated weak, medium or strong.
+- **Categories and search**: `personal`, `work`, `finance` and `device`, plus instant search.
+- **Responsive**: works on phones, tablets and desktops.
 
-## 🧱 Tech stack
+## Tech stack
 
 | Layer    | Tools                                                           |
 | -------- | --------------------------------------------------------------- |
@@ -60,7 +58,7 @@
 | Backend  | Next.js Route Handlers, Mongoose                                |
 | Security | bcryptjs, jsonwebtoken, crypto-js (AES)                         |
 
-## 🚀 Getting started
+## Getting started
 
 ### 1. Requirements
 
@@ -95,7 +93,7 @@ Generate strong secrets with:
 node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"
 ```
 
-> ⚠️ **Back up your `ENCRYPTION_KEY`.** If you lose or change it, nobody can read the passwords already saved.
+> **Back up your `ENCRYPTION_KEY`.** If you lose or change it, nobody can read the passwords already saved.
 
 ### 4. Run
 
@@ -105,7 +103,7 @@ npm run dev
 
 Then open **http://localhost:3000**.
 
-## 📜 Scripts
+## Scripts
 
 | Command                        | What it does                                 |
 | ------------------------------ | -------------------------------------------- |
@@ -115,7 +113,7 @@ Then open **http://localhost:3000**.
 | `npm run lint`                 | Lint with ESLint                             |
 | `npm run seed:demo -- <email>` | Add 10 demo passwords to an existing account |
 
-## 🗺️ Project structure
+## Project structure
 
 ```text
 ├── middleware.ts             Route protection (JWT check)
@@ -137,7 +135,7 @@ Then open **http://localhost:3000**.
     └── models/               User and Password schemas
 ```
 
-## 🔌 API
+## API
 
 All `/api/passwords` routes require the `token` cookie.
 
@@ -151,10 +149,6 @@ All `/api/passwords` routes require the `token` cookie.
 | `PUT`    | `/api/passwords`         | `{ id, ...fields to change }`                     |
 | `DELETE` | `/api/passwords?id=<id>` | No body                                           |
 
-## ☁️ Deploy
+## Deploy
 
 Works out of the box on [Vercel](https://vercel.com). Import the repo and add the three environment variables in the project settings.
-
----
-
-<p align="center">Made with ❤️ and Next.js</p>
